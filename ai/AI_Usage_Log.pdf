@@ -1,0 +1,255 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 8 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 3638 >>
+stream
+BT /F1 16 Tf 50 750 Td (AI Usage Log - VancoCalc) Tj ET
+BT /F1 10 Tf 50 728 Td () Tj ET
+BT /F1 10 Tf 50 718 Td (**Course:** CDE2313 Mobile Application Development) Tj ET
+BT /F1 10 Tf 50 704 Td (**Group Members:** Mohamed Hamdan \(AIU24102199\), Mohammed Saad) Tj ET
+BT /F1 10 Tf 50 690 Td (**Academic Session:** 2025/2026, Semester 3) Tj ET
+BT /F1 10 Tf 50 676 Td (**Institution:** Albukhary International University) Tj ET
+BT /F1 10 Tf 50 662 Td () Tj ET
+50 650 m 550 650 l S
+BT /F1 10 Tf 50 644 Td () Tj ET
+BT /F1 13 Tf 50 634 Td (Declaration) Tj ET
+BT /F1 10 Tf 50 616 Td () Tj ET
+BT /F1 10 Tf 50 606 Td (This log documents all use of Generative AI tools during the development of VancoCalc in accordance ) Tj ET
+BT /F1 10 Tf 50 592 Td () Tj ET
+50 580 m 550 580 l S
+BT /F1 10 Tf 50 574 Td () Tj ET
+BT /F1 13 Tf 50 564 Td (AI Tool Used) Tj ET
+BT /F1 10 Tf 50 546 Td () Tj ET
+BT /F1 8 Tf 50 536 Td (Tool) Tj ET
+BT /F1 8 Tf 145 536 Td (Provider) Tj ET
+BT /F1 8 Tf 240 536 Td (Version Used) Tj ET
+BT /F1 8 Tf 50 524 Td (---) Tj ET
+BT /F1 8 Tf 145 524 Td (---) Tj ET
+BT /F1 8 Tf 240 524 Td (---) Tj ET
+BT /F1 8 Tf 50 512 Td (ChatGPT) Tj ET
+BT /F1 8 Tf 145 512 Td (OpenAI) Tj ET
+BT /F1 8 Tf 240 512 Td (GPT-4o) Tj ET
+BT /F1 10 Tf 50 500 Td () Tj ET
+50 488 m 550 488 l S
+BT /F1 10 Tf 50 482 Td () Tj ET
+BT /F1 13 Tf 50 472 Td (Usage Log) Tj ET
+BT /F1 10 Tf 50 454 Td () Tj ET
+BT /F1 11 Tf 50 444 Td (Entry 1 - Understanding Jetpack Compose Navigation) Tj ET
+BT /F1 10 Tf 50 428 Td () Tj ET
+BT /F1 10 Tf 50 418 Td (**Date:** Week 2) Tj ET
+BT /F1 10 Tf 50 404 Td (**Purpose:** Learning) Tj ET
+BT /F1 10 Tf 50 390 Td (**Prompt \(representative\):**) Tj ET
+BT /F1 9 Tf 65 376 Td ("How does Navigation Compose work in an Android app? How do I pass data between screens?") Tj ET
+BT /F1 10 Tf 50 363 Td () Tj ET
+BT /F1 10 Tf 50 353 Td (**AI Output Summary:** Explained `NavHost`, `composable\(\)`, and route-based navigation. Showed examp) Tj ET
+BT /F1 10 Tf 50 339 Td () Tj ET
+BT /F1 10 Tf 50 329 Td (**Adopted:** Understood the concept of using a ViewModel shared across screens rather than passing d) Tj ET
+BT /F1 10 Tf 50 315 Td () Tj ET
+BT /F1 10 Tf 50 305 Td (**Rejected / Modified:** AI suggested using `navigate\(\)` with string arguments. We chose shared View) Tj ET
+BT /F1 10 Tf 50 291 Td () Tj ET
+BT /F1 10 Tf 50 281 Td (**Reflection:** This helped us understand the difference between route-argument navigation and ViewM) Tj ET
+BT /F1 10 Tf 50 267 Td () Tj ET
+50 255 m 550 255 l S
+BT /F1 10 Tf 50 249 Td () Tj ET
+BT /F1 11 Tf 50 239 Td (Entry 2 - Cockcroft-Gault Formula Implementation) Tj ET
+BT /F1 10 Tf 50 223 Td () Tj ET
+BT /F1 10 Tf 50 213 Td (**Date:** Week 2) Tj ET
+BT /F1 10 Tf 50 199 Td (**Purpose:** Understanding pharmacokinetic equations) Tj ET
+BT /F1 10 Tf 50 185 Td (**Prompt \(representative\):**) Tj ET
+BT /F1 9 Tf 65 171 Td ("Explain the Cockcroft-Gault equation for creatinine clearance and how to implement it in Kotlin.") Tj ET
+BT /F1 10 Tf 50 158 Td () Tj ET
+BT /F1 10 Tf 50 148 Td (**AI Output Summary:** Provided the formula `[\(140 - age\) x weight] / \(SCr x 72\)` with the 0.85 fema) Tj ET
+BT /F1 10 Tf 50 134 Td () Tj ET
+BT /F1 10 Tf 50 124 Td (**Adopted:** The base formula was used directly. We added CrCl capping at 120 mL/min \(from literatur) Tj ET
+BT /F1 10 Tf 50 110 Td () Tj ET
+BT /F1 10 Tf 50 100 Td (**Rejected / Modified:** AI used simple total body weight. We modified the implementation to use dos) Tj ET
+BT /F1 10 Tf 50 86 Td () Tj ET
+BT /F1 10 Tf 50 76 Td (**Reflection:** AI gave a good starting point but clinical guidelines required additional refinement) Tj ET
+BT /F1 10 Tf 50 62 Td () Tj ET
+endstream
+endobj
+5 0 obj
+<< /Length 3825 >>
+stream
+50 748 m 550 748 l S
+BT /F1 10 Tf 50 742 Td () Tj ET
+BT /F1 11 Tf 50 732 Td (Entry 3 - Sawchuk-Zaske Two-Point Method) Tj ET
+BT /F1 10 Tf 50 716 Td () Tj ET
+BT /F1 10 Tf 50 706 Td (**Date:** Week 3) Tj ET
+BT /F1 10 Tf 50 692 Td (**Purpose:** Understanding and implementing the PRE+POST workflow) Tj ET
+BT /F1 10 Tf 50 678 Td (**Prompt \(representative\):**) Tj ET
+BT /F1 9 Tf 65 664 Td ("Explain the Sawchuk-Zaske method for individualising vancomycin pharmacokinetics using two drug levels.") Tj ET
+BT /F1 10 Tf 50 651 Td () Tj ET
+BT /F1 10 Tf 50 641 Td (**AI Output Summary:** Described the method for back-calculating patient-specific Ke from two measur) Tj ET
+BT /F1 10 Tf 50 627 Td () Tj ET
+BT /F1 10 Tf 50 617 Td (**Adopted:** The Ke derivation formula. Implemented as `TDMCalculator.individualizePrePost\(\)`.) Tj ET
+BT /F1 10 Tf 50 603 Td () Tj ET
+BT /F1 10 Tf 50 593 Td (**Rejected / Modified:** AI described a simplified version that did not account for the infusion dur) Tj ET
+BT /F1 10 Tf 50 579 Td () Tj ET
+BT /F1 10 Tf 50 569 Td (**Reflection:** AI was useful for grasping the conceptual framework but the clinical implementation ) Tj ET
+BT /F1 10 Tf 50 555 Td () Tj ET
+50 543 m 550 543 l S
+BT /F1 10 Tf 50 537 Td () Tj ET
+BT /F1 11 Tf 50 527 Td (Entry 4 - Kotlin `data class` and `sealed class` Patterns) Tj ET
+BT /F1 10 Tf 50 511 Td () Tj ET
+BT /F1 10 Tf 50 501 Td (**Date:** Week 2) Tj ET
+BT /F1 10 Tf 50 487 Td (**Purpose:** Learning Android/Kotlin patterns) Tj ET
+BT /F1 10 Tf 50 473 Td (**Prompt \(representative\):**) Tj ET
+BT /F1 9 Tf 65 459 Td ("What is a sealed class in Kotlin and when should I use it? Show an example for representing a result state.") Tj ET
+BT /F1 10 Tf 50 446 Td () Tj ET
+BT /F1 10 Tf 50 436 Td (**AI Output Summary:** Explained sealed classes as algebraic data types. Showed a `Result` sealed cl) Tj ET
+BT /F1 10 Tf 50 422 Td () Tj ET
+BT /F1 10 Tf 50 412 Td (**Adopted:** Used the sealed class pattern for `ValidationResult` \(`Valid` and `Invalid` subtypes\) a) Tj ET
+BT /F1 10 Tf 50 398 Td () Tj ET
+BT /F1 10 Tf 50 388 Td (**Rejected / Modified:** AI's example used generic `Result<T>`. We adapted it to domain-specific `Va) Tj ET
+BT /F1 10 Tf 50 374 Td () Tj ET
+BT /F1 10 Tf 50 364 Td (**Reflection:** This was a direct learning use. The pattern improved our code's readability and made) Tj ET
+BT /F1 10 Tf 50 350 Td () Tj ET
+50 338 m 550 338 l S
+BT /F1 10 Tf 50 332 Td () Tj ET
+BT /F1 11 Tf 50 322 Td (Entry 5 - Material 3 Theming in Jetpack Compose) Tj ET
+BT /F1 10 Tf 50 306 Td () Tj ET
+BT /F1 10 Tf 50 296 Td (**Date:** Week 3) Tj ET
+BT /F1 10 Tf 50 282 Td (**Purpose:** UI design and implementation) Tj ET
+BT /F1 10 Tf 50 268 Td (**Prompt \(representative\):**) Tj ET
+BT /F1 9 Tf 65 254 Td ("How do I implement a Material 3 theme with dynamic colour in Jetpack Compose for Android 12+?") Tj ET
+BT /F1 10 Tf 50 241 Td () Tj ET
+BT /F1 10 Tf 50 231 Td (**AI Output Summary:** Showed how to use `dynamicDarkColorScheme\(\)` and `dynamicLightColorScheme\(\)` ) Tj ET
+BT /F1 10 Tf 50 217 Td () Tj ET
+BT /F1 10 Tf 50 207 Td (**Adopted:** The dynamic colour pattern used in `Theme.kt`.) Tj ET
+BT /F1 10 Tf 50 193 Td () Tj ET
+BT /F1 10 Tf 50 183 Td (**Rejected / Modified:** We extended the theme with a custom blue-based medical colour palette for A) Tj ET
+BT /F1 10 Tf 50 169 Td () Tj ET
+BT /F1 10 Tf 50 159 Td (**Reflection:** Compose theming documentation is dense; AI clarified the API branching logic quickly) Tj ET
+BT /F1 10 Tf 50 145 Td () Tj ET
+50 133 m 550 133 l S
+BT /F1 10 Tf 50 127 Td () Tj ET
+BT /F1 11 Tf 50 117 Td (Entry 6 - Debugging: ViewModel State Not Updating) Tj ET
+BT /F1 10 Tf 50 101 Td () Tj ET
+BT /F1 10 Tf 50 91 Td (**Date:** Week 4) Tj ET
+BT /F1 10 Tf 50 77 Td (**Purpose:** Debugging) Tj ET
+BT /F1 10 Tf 50 63 Td (**Prompt \(representative\):**) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 4592 >>
+stream
+BT /F1 9 Tf 65 750 Td ("In Jetpack Compose, my screen is not recomposing when I update a value inside a data class held by ViewModel using mutableStateOf. Why?") Tj ET
+BT /F1 10 Tf 50 737 Td () Tj ET
+BT /F1 10 Tf 50 727 Td (**AI Output Summary:** Explained that Compose only triggers recomposition when the reference changes) Tj ET
+BT /F1 10 Tf 50 713 Td () Tj ET
+BT /F1 10 Tf 50 703 Td (**Adopted:** We verified we were always using `.copy\(\)` on CalculationInput updates in the ViewModel) Tj ET
+BT /F1 10 Tf 50 689 Td () Tj ET
+BT /F1 10 Tf 50 679 Td (**Reflection:** Confirmed existing correct implementation. Useful as a diagnostic check.) Tj ET
+BT /F1 10 Tf 50 665 Td () Tj ET
+50 653 m 550 653 l S
+BT /F1 10 Tf 50 647 Td () Tj ET
+BT /F1 11 Tf 50 637 Td (Entry 7 - Unit Test Structure for Pure Functions) Tj ET
+BT /F1 10 Tf 50 621 Td () Tj ET
+BT /F1 10 Tf 50 611 Td (**Date:** Week 4) Tj ET
+BT /F1 10 Tf 50 597 Td (**Purpose:** Understanding testing practices) Tj ET
+BT /F1 10 Tf 50 583 Td (**Prompt \(representative\):**) Tj ET
+BT /F1 9 Tf 65 569 Td ("How do I write JUnit 4 unit tests for a Kotlin class that has no Android dependencies?") Tj ET
+BT /F1 10 Tf 50 556 Td () Tj ET
+BT /F1 10 Tf 50 546 Td (**AI Output Summary:** Explained `@Test`, `@Before`, and `assertEquals` / `assertTrue` assertions. S) Tj ET
+BT /F1 10 Tf 50 532 Td () Tj ET
+BT /F1 10 Tf 50 522 Td (**Adopted:** Test class structure and `@Before` setup pattern for `TDMCalculatorTest` and `InputVali) Tj ET
+BT /F1 10 Tf 50 508 Td () Tj ET
+BT /F1 10 Tf 50 498 Td (**Rejected / Modified:** AI's examples used hardcoded values without pharmacokinetic context. All te) Tj ET
+BT /F1 10 Tf 50 484 Td () Tj ET
+BT /F1 10 Tf 50 474 Td (**Reflection:** The structural boilerplate was straightforward to learn from AI. The actual test des) Tj ET
+BT /F1 10 Tf 50 460 Td () Tj ET
+50 448 m 550 448 l S
+BT /F1 10 Tf 50 442 Td () Tj ET
+BT /F1 13 Tf 50 432 Td (Summary) Tj ET
+BT /F1 10 Tf 50 414 Td () Tj ET
+BT /F1 8 Tf 50 404 Td (Use) Tj ET
+BT /F1 8 Tf 145 404 Td (Adopted) Tj ET
+BT /F1 8 Tf 240 404 Td (Rejected/Modified) Tj ET
+BT /F1 8 Tf 335 404 Td (Learning Value) Tj ET
+BT /F1 8 Tf 50 392 Td (---) Tj ET
+BT /F1 8 Tf 145 392 Td (---) Tj ET
+BT /F1 8 Tf 240 392 Td (---) Tj ET
+BT /F1 8 Tf 335 392 Td (---) Tj ET
+BT /F1 8 Tf 50 380 Td (Navigation Compose pattern) Tj ET
+BT /F1 8 Tf 145 380 Td ([OK] Concept) Tj ET
+BT /F1 8 Tf 240 380 Td (Modified architecture choice) Tj ET
+BT /F1 8 Tf 335 380 Td (High) Tj ET
+BT /F1 8 Tf 50 368 Td (Cockcroft-Gault formula) Tj ET
+BT /F1 8 Tf 145 368 Td ([OK] Base formula) Tj ET
+BT /F1 8 Tf 240 368 Td (Added IBW/ABW, cap) Tj ET
+BT /F1 8 Tf 335 368 Td (Medium) Tj ET
+BT /F1 8 Tf 50 356 Td (Sawchuk-Zaske method) Tj ET
+BT /F1 8 Tf 145 356 Td ([OK] Ke formula) Tj ET
+BT /F1 8 Tf 240 356 Td (Corrected timing variables) Tj ET
+BT /F1 8 Tf 335 356 Td (High) Tj ET
+BT /F1 8 Tf 50 344 Td (Sealed class pattern) Tj ET
+BT /F1 8 Tf 145 344 Td ([OK] Pattern) Tj ET
+BT /F1 8 Tf 240 344 Td (Adapted to domain) Tj ET
+BT /F1 8 Tf 335 344 Td (High) Tj ET
+BT /F1 8 Tf 50 332 Td (Material 3 dynamic colour) Tj ET
+BT /F1 8 Tf 145 332 Td ([OK] API pattern) Tj ET
+BT /F1 8 Tf 240 332 Td (Custom colour palette) Tj ET
+BT /F1 8 Tf 335 332 Td (Medium) Tj ET
+BT /F1 8 Tf 50 320 Td (ViewModel debugging) Tj ET
+BT /F1 8 Tf 145 320 Td ([OK] Confirmed) Tj ET
+BT /F1 8 Tf 240 320 Td (-) Tj ET
+BT /F1 8 Tf 335 320 Td (Low) Tj ET
+BT /F1 8 Tf 50 308 Td (Unit test structure) Tj ET
+BT /F1 8 Tf 145 308 Td ([OK] Structure) Tj ET
+BT /F1 8 Tf 240 308 Td (All test logic written by us) Tj ET
+BT /F1 8 Tf 335 308 Td (Medium) Tj ET
+BT /F1 10 Tf 50 296 Td () Tj ET
+50 284 m 550 284 l S
+BT /F1 10 Tf 50 278 Td () Tj ET
+BT /F1 13 Tf 50 268 Td (Reflection) Tj ET
+BT /F1 10 Tf 50 250 Td () Tj ET
+BT /F1 10 Tf 50 240 Td (ChatGPT was most useful as an **on-demand reference tool** - replacing time spent searching document) Tj ET
+BT /F1 10 Tf 50 226 Td () Tj ET
+BT /F1 10 Tf 50 216 Td (However, the clinical and pharmacokinetic content - the calculation formulas, the adjustment factors) Tj ET
+BT /F1 10 Tf 50 202 Td () Tj ET
+BT /F1 10 Tf 50 192 Td (Every AI-generated code snippet was reviewed, understood, and often rewritten before being incorpora) Tj ET
+BT /F1 10 Tf 50 178 Td () Tj ET
+50 166 m 550 166 l S
+BT /F1 10 Tf 50 160 Td () Tj ET
+BT /F1 10 Tf 50 150 Td (*All members of the group reviewed this log and confirm it accurately represents our AI usage.*) Tj ET
+BT /F1 10 Tf 50 136 Td () Tj ET
+BT /F1 10 Tf 50 126 Td (**Mohamed Hamdan** \(AIU24102199\)) Tj ET
+BT /F1 10 Tf 50 112 Td (**Mohammed Saad**) Tj ET
+BT /F1 10 Tf 50 98 Td () Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000001 00000 n 
+0000000002 00000 n 
+0000000003 00000 n 
+0000000004 00000 n 
+0000000005 00000 n 
+0000000006 00000 n 
+0000000007 00000 n 
+0000000008 00000 n 
+0000000009 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+12786
+%%EOF
