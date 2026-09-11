@@ -1,0 +1,185 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 11758 >>
+stream
+BT /F1 20 Tf 50 700 Td (Architecture) Tj ET
+50 670 m 550 670 l S
+BT /F1 10 Tf 50 645 Td (Converted from Markdown) Tj ET
+
+BT /F1 16 Tf 50 745 Td (VancoCalc - Architecture & Flow Diagrams) Tj ET
+50 722.6 m 550 722.6 l S
+50 710.6 m 550 710.6 l S
+BT /F1 13 Tf 50 697.6 Td (1. Application Architecture \(MVVM\)) Tj ET
+BT /F1 9 Tf 50 673.4 Td (????????????????????????????????????????????????????????????????) Tj ET
+BT /F1 9 Tf 50 660.8 Td (?                         UI Layer                             ?) Tj ET
+BT /F1 9 Tf 50 648.1999999999999 Td (?                   \(Jetpack Compose Screens\)                  ?) Tj ET
+BT /F1 9 Tf 50 635.5999999999999 Td (?                                                              ?) Tj ET
+BT /F1 9 Tf 50 622.9999999999999 Td (?  HomeScreen ?? PatientInputScreen ?? CalculationInputScreen  ?) Tj ET
+BT /F1 9 Tf 50 610.3999999999999 Td (?       ?                                        ?             ?) Tj ET
+BT /F1 9 Tf 50 597.7999999999998 Td (?  ExplanationScreen ?? ResultScreen ?? ReviewScreen           ?) Tj ET
+BT /F1 9 Tf 50 585.1999999999998 Td (????????????????????????????????????????????????????????????????) Tj ET
+BT /F1 9 Tf 50 572.5999999999998 Td (?  observes state / calls functions) Tj ET
+BT /F1 9 Tf 50 559.9999999999998 Td (?) Tj ET
+BT /F1 9 Tf 50 547.3999999999997 Td (????????????????????????????????????????????????????????????????) Tj ET
+BT /F1 9 Tf 50 534.7999999999997 Td (?                      ViewModel Layer                         ?) Tj ET
+BT /F1 9 Tf 50 522.1999999999997 Td (?                  CalculationViewModel                        ?) Tj ET
+BT /F1 9 Tf 50 509.5999999999997 Td (?                                                              ?) Tj ET
+BT /F1 9 Tf 50 496.99999999999966 Td (?  patientData: PatientData                                    ?) Tj ET
+BT /F1 9 Tf 50 484.39999999999964 Td (?  calculationInput: CalculationInput                          ?) Tj ET
+BT /F1 9 Tf 50 471.7999999999996 Td (?  calculationResult: CalculationResult?                       ?) Tj ET
+BT /F1 9 Tf 50 459.1999999999996 Td (?  validationResult: ValidationResult                          ?) Tj ET
+BT /F1 9 Tf 50 446.59999999999957 Td (????????????????????????????????????????????????????????????????) Tj ET
+BT /F1 9 Tf 50 433.99999999999955 Td (?                      ?) Tj ET
+BT /F1 9 Tf 50 421.3999999999995 Td (?                      ?) Tj ET
+BT /F1 9 Tf 50 408.7999999999995 Td (????????????????????????  ????????????????????????????????????) Tj ET
+BT /F1 9 Tf 50 396.1999999999995 Td (?   InputValidator     ?  ?         TDMCalculator            ?) Tj ET
+BT /F1 9 Tf 50 383.59999999999945 Td (?                      ?  ?                                  ?) Tj ET
+BT /F1 9 Tf 50 370.99999999999943 Td (?  validate\(\)          ?  ?  calculateIbw\(\)                  ?) Tj ET
+BT /F1 9 Tf 50 358.3999999999994 Td (?  ? ValidationResult  ?  ?  calculateDosingWeight\(\)         ?) Tj ET
+BT /F1 9 Tf 50 345.7999999999994 Td (?                      ?  ?  calculateCrCl\(\)                 ?) Tj ET
+BT /F1 9 Tf 50 333.19999999999936 Td (?  ERROR / WARNING     ?  ?  calculateKe\(\)                   ?) Tj ET
+BT /F1 9 Tf 50 320.59999999999934 Td (?  severity levels     ?  ?  individualizePrePost\(\)          ?) Tj ET
+BT /F1 9 Tf 50 307.9999999999993 Td (????????????????????????  ?  calculate\(\) ? CalculationResult ?) Tj ET
+BT /F1 9 Tf 50 295.3999999999993 Td (????????????????????????????????????) Tj ET
+50 278.7999999999993 m 550 278.7999999999993 l S
+BT /F1 13 Tf 50 265.7999999999993 Td (2. Navigation Flow) Tj ET
+BT /F1 9 Tf 50 241.59999999999928 Td (???????????) Tj ET
+BT /F1 9 Tf 50 228.9999999999993 Td (?  Home   ?) Tj ET
+BT /F1 9 Tf 50 216.3999999999993 Td (???????????) Tj ET
+BT /F1 9 Tf 50 203.7999999999993 Td (? onNext) Tj ET
+BT /F1 9 Tf 50 191.1999999999993 Td (?) Tj ET
+BT /F1 9 Tf 50 178.5999999999993 Td (???????????????????) Tj ET
+BT /F1 9 Tf 50 165.99999999999932 Td (?  Patient Input  ?) Tj ET
+BT /F1 9 Tf 50 153.39999999999932 Td (???????????????????) Tj ET
+BT /F1 9 Tf 50 140.79999999999933 Td (? onNext \(after validate\)) Tj ET
+BT /F1 9 Tf 50 128.19999999999933 Td (?) Tj ET
+BT /F1 9 Tf 50 115.59999999999934 Td (??????????????????????????) Tj ET
+BT /F1 9 Tf 50 102.99999999999935 Td (?   Calculation Input    ?) Tj ET
+BT /F1 9 Tf 50 90.39999999999935 Td (??????????????????????????) Tj ET
+BT /F1 9 Tf 50 77.79999999999936 Td (? onNext) Tj ET
+BT /F1 9 Tf 50 65.19999999999936 Td (?) Tj ET
+BT /F1 9 Tf 50 52.59999999999936 Td (?????????????????) Tj ET
+BT /F1 9 Tf 50 39.99999999999936 Td (?    Review     ????????????????????) Tj ET
+BT /F1 9 Tf 50 27.39999999999936 Td (?????????????????                  ?) Tj ET
+BT /F1 9 Tf 50 14.79999999999936 Td (? onCalculate + onNext      ? onBack) Tj ET
+BT /F1 9 Tf 50 2.19999999999936 Td (?                          ?) Tj ET
+BT /F1 9 Tf 50 -10.40000000000064 Td (?????????????????                  ?) Tj ET
+BT /F1 9 Tf 50 -23.00000000000064 Td (?    Result     ?????????????????????) Tj ET
+BT /F1 9 Tf 50 -35.60000000000064 Td (?????????????????) Tj ET
+BT /F1 9 Tf 50 -48.20000000000064 Td (? onExplanation) Tj ET
+BT /F1 9 Tf 50 -60.800000000000644 Td (?) Tj ET
+BT /F1 9 Tf 50 -73.40000000000065 Td (?????????????????) Tj ET
+BT /F1 9 Tf 50 -86.00000000000064 Td (?  Explanation  ?) Tj ET
+BT /F1 9 Tf 50 -98.60000000000063 Td (?????????????????) Tj ET
+50 -115.20000000000063 m 550 -115.20000000000063 l S
+BT /F1 13 Tf 50 -128.2000000000006 Td (3. Data Flow) Tj ET
+BT /F1 9 Tf 50 -152.4000000000006 Td (User Input \(UI\)) Tj ET
+BT /F1 9 Tf 50 -165.0000000000006 Td (?) Tj ET
+BT /F1 9 Tf 50 -177.6000000000006 Td (?) Tj ET
+BT /F1 9 Tf 50 -190.20000000000059 Td (CalculationViewModel.updateXxx\(\)) Tj ET
+BT /F1 9 Tf 50 -202.80000000000058 Td (?) Tj ET
+BT /F1 9 Tf 50 -215.40000000000057 Td (?) Tj ET
+BT /F1 9 Tf 50 -228.00000000000057 Td (CalculationInput \(immutable data class, copied on each update\)) Tj ET
+BT /F1 9 Tf 50 -240.60000000000056 Td (?) Tj ET
+BT /F1 9 Tf 50 -253.20000000000056 Td (???? InputValidator.validate\(\)) Tj ET
+BT /F1 9 Tf 50 -265.8000000000006 Td (?         ???? ValidationResult \(Valid / Invalid with errors\)) Tj ET
+BT /F1 9 Tf 50 -278.4000000000006 Td (?) Tj ET
+BT /F1 9 Tf 50 -291.0000000000006 Td (???? TDMCalculator.calculate\(\)) Tj ET
+BT /F1 9 Tf 50 -303.60000000000065 Td (?) Tj ET
+BT /F1 9 Tf 50 -316.20000000000067 Td (??? calculateIbw\(\)      ? ibw) Tj ET
+BT /F1 9 Tf 50 -328.8000000000007 Td (??? calculateDosingWeight\(\) ? dosingWeight) Tj ET
+BT /F1 9 Tf 50 -341.4000000000007 Td (??? calculateCrCl\(\)     ? crcl) Tj ET
+BT /F1 9 Tf 50 -354.00000000000074 Td (??? calculateKe\(\)       ? ke \(population\)) Tj ET
+BT /F1 9 Tf 50 -366.60000000000076 Td (?   OR individualizePrePost\(\) ? ke \(patient-specific\)) Tj ET
+BT /F1 9 Tf 50 -379.2000000000008 Td (??? calculateHalfLife\(\) ? halfLife) Tj ET
+BT /F1 9 Tf 50 -391.8000000000008 Td (??? calculateClearance\(\)? clearance) Tj ET
+BT /F1 9 Tf 50 -404.40000000000083 Td (??? calculateCmax\(\)     ? cmax) Tj ET
+BT /F1 9 Tf 50 -417.00000000000085 Td (??? calculateCmin\(\)     ? cmin) Tj ET
+BT /F1 9 Tf 50 -429.6000000000009 Td (??? AUC?? = dailyDose / clearance) Tj ET
+BT /F1 9 Tf 50 -442.2000000000009 Td (??? aucMic = auc24 / mic) Tj ET
+BT /F1 9 Tf 50 -454.8000000000009 Td (??? Dose recommendation \(if AUC?? out of range\)) Tj ET
+BT /F1 9 Tf 50 -467.40000000000094 Td (??? buildExplanation\(\)  ? steps list + text) Tj ET
+BT /F1 9 Tf 50 -480.00000000000097 Td (?) Tj ET
+BT /F1 9 Tf 50 -492.600000000001 Td (?) Tj ET
+BT /F1 9 Tf 50 -505.200000000001 Td (CalculationResult) Tj ET
+BT /F1 9 Tf 50 -517.800000000001 Td (?) Tj ET
+BT /F1 9 Tf 50 -530.400000000001 Td (?) Tj ET
+BT /F1 9 Tf 50 -543.000000000001 Td (CalculationViewModel.calculationResult) Tj ET
+BT /F1 9 Tf 50 -555.600000000001 Td (?) Tj ET
+BT /F1 9 Tf 50 -568.2000000000011 Td (?) Tj ET
+BT /F1 9 Tf 50 -580.8000000000011 Td (ResultScreen / ExplanationScreen) Tj ET
+50 -597.4000000000011 m 550 -597.4000000000011 l S
+BT /F1 13 Tf 50 -610.4000000000011 Td (4. Package Dependencies) Tj ET
+BT /F1 9 Tf 50 -634.6000000000012 Td (ui/screens          ??? viewmodel \(CalculationViewModel\)) Tj ET
+BT /F1 9 Tf 50 -647.2000000000012 Td (??? data/model \(read-only, for display\)) Tj ET
+BT /F1 9 Tf 50 -663.8000000000012 Td (viewmodel           ??? data/model) Tj ET
+BT /F1 9 Tf 50 -676.4000000000012 Td (??? engine/TDMCalculator) Tj ET
+BT /F1 9 Tf 50 -689.0000000000013 Td (??? validation/InputValidator) Tj ET
+BT /F1 9 Tf 50 -705.6000000000013 Td (engine/TDMCalculator ??? data/model \(pure function, no Android deps\)) Tj ET
+BT /F1 9 Tf 50 -722.2000000000013 Td (validation/InputValidator ??? data/model \(pure function, no Android deps\)) Tj ET
+BT /F1 9 Tf 50 -738.8000000000013 Td (data/model          ?? \(no dependencies - plain Kotlin data classes\)) Tj ET
+50 -755.4000000000013 m 550 -755.4000000000013 l S
+BT /F1 13 Tf 50 -768.4000000000013 Td (5. Class Diagram \(simplified\)) Tj ET
+BT /F1 9 Tf 50 -792.6000000000014 Td (PatientData) Tj ET
+BT /F1 9 Tf 60 -805.2000000000014 Td (  * weight: Double) Tj ET
+BT /F1 9 Tf 60 -817.8000000000014 Td (  * height: Double) Tj ET
+BT /F1 9 Tf 60 -830.4000000000015 Td (  * age: Int) Tj ET
+BT /F1 9 Tf 60 -843.0000000000015 Td (  * gender: Gender) Tj ET
+BT /F1 9 Tf 60 -855.6000000000015 Td (  * serumCreatinine: Double) Tj ET
+BT /F1 9 Tf 50 -872.2000000000015 Td (CalculationInput) Tj ET
+BT /F1 9 Tf 60 -884.8000000000015 Td (  * workflowType: WorkflowType) Tj ET
+BT /F1 9 Tf 60 -897.4000000000016 Td (  * patient: PatientData) Tj ET
+BT /F1 9 Tf 60 -910.0000000000016 Td (  * dose: Double) Tj ET
+BT /F1 9 Tf 60 -922.6000000000016 Td (  * interval: Double) Tj ET
+BT /F1 9 Tf 60 -935.2000000000016 Td (  * infusionDuration: Double) Tj ET
+BT /F1 9 Tf 60 -947.8000000000017 Td (  * preDoseConcentration: Double?) Tj ET
+BT /F1 9 Tf 60 -960.4000000000017 Td (  * postDoseConcentration: Double?) Tj ET
+BT /F1 9 Tf 60 -973.0000000000017 Td (  * mic: Double) Tj ET
+BT /F1 9 Tf 60 -985.6000000000017 Td (  * postDoseSamplingTime: Double) Tj ET
+BT /F1 9 Tf 50 -1002.2000000000018 Td (CalculationResult) Tj ET
+BT /F1 9 Tf 60 -1014.8000000000018 Td (  * ke, halfLife, vd, clearance: Double) Tj ET
+BT /F1 9 Tf 60 -1027.4000000000017 Td (  * auc24, aucMic, mic: Double) Tj ET
+BT /F1 9 Tf 60 -1040.0000000000016 Td (  * cmax, cmin, crcl: Double) Tj ET
+BT /F1 9 Tf 60 -1052.6000000000015 Td (  * ibw, dosingWeight: Double) Tj ET
+BT /F1 9 Tf 60 -1065.2000000000014 Td (  * recommendedDose: Double?) Tj ET
+BT /F1 9 Tf 60 -1077.8000000000013 Td (  * steps: List<CalculationStep>) Tj ET
+BT /F1 9 Tf 50 -1094.4000000000012 Td (TDMCalculator) Tj ET
+BT /F1 9 Tf 60 -1107.0000000000011 Td (  * calculate\(input\): CalculationResult) Tj ET
+BT /F1 9 Tf 60 -1119.600000000001 Td (  * calculateIbw\(patient\): Double) Tj ET
+BT /F1 9 Tf 60 -1132.200000000001 Td (  * calculateDosingWeight\(patient, ibw\): Double) Tj ET
+BT /F1 9 Tf 60 -1144.8000000000009 Td (  * calculateCrCl\(patient, dosingWeight\): Double) Tj ET
+BT /F1 9 Tf 60 -1157.4000000000008 Td (  * individualizePrePost\(...\): Pair<Double,Double>) Tj ET
+BT /F1 9 Tf 50 -1174.0000000000007 Td (InputValidator) Tj ET
+BT /F1 9 Tf 60 -1186.6000000000006 Td (  * validate\(input\): ValidationResult) Tj ET
+BT /F1 9 Tf 60 -1199.2000000000005 Td (  * validatePatient\(patient\): List<ValidationError>) Tj ET
+BT /F1 9 Tf 60 -1211.8000000000004 Td (  * validateDose\(input\): List<ValidationError>) Tj ET
+BT /F1 9 Tf 60 -1224.4000000000003 Td (  * validateConcentrations\(input\): List<ValidationError>) Tj ET
+BT /F1 9 Tf 60 -1237.0000000000002 Td (  * validateSamplingTimes\(input\): List<ValidationError>) Tj ET
+BT /F1 9 Tf 60 -1249.6000000000001 Td (  * validateMic\(input\): List<ValidationError>) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000001 00000 n 
+0000000002 00000 n 
+0000000003 00000 n 
+0000000004 00000 n 
+0000000005 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+12122
+%%EOF

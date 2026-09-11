@@ -1,0 +1,146 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 10995 >>
+stream
+BT /F1 20 Tf 50 700 Td (Case Study Analysis) Tj ET
+50 670 m 550 670 l S
+BT /F1 10 Tf 50 645 Td (Converted from Markdown) Tj ET
+
+BT /F1 16 Tf 50 745 Td (Case Study Analysis - VancoCalc) Tj ET
+50 722.6 m 550 722.6 l S
+BT /F1 9 Tf 50 710.6 Td (Course: CDE2313 Mobile Application Development) Tj ET
+BT /F1 9 Tf 50 698.0 Td (Group Members: Mohamed Hamdan \(AIU24102199\), Mohammed Saad) Tj ET
+BT /F1 9 Tf 50 685.4 Td (Lecturer: Ts Mohd Zulkifli Mohd Zaki) Tj ET
+BT /F1 9 Tf 50 672.8 Td (Institution: Albukhary International University) Tj ET
+50 656.1999999999999 m 550 656.1999999999999 l S
+BT /F1 13 Tf 50 643.1999999999999 Td (1. Background) Tj ET
+BT /F1 9 Tf 50 618.9999999999999 Td (Vancomycin is a glycopeptide antibiotic used as first-line therapy against serious) Tj ET
+BT /F1 9 Tf 50 606.3999999999999 Td (gram-positive infections including methicillin-resistant Staphylococcus aureus) Tj ET
+BT /F1 9 Tf 50 593.7999999999998 Td (\(MRSA\), Enterococcus spp., and coagulase-negative staphylococci. Because of its) Tj ET
+BT /F1 9 Tf 50 581.1999999999998 Td (concentration-independent pharmacodynamics, efficacy is correlated with the ratio of) Tj ET
+BT /F1 9 Tf 50 568.5999999999998 Td (the 24-hour area under the concentration-time curve to the minimum inhibitory) Tj ET
+BT /F1 9 Tf 50 555.9999999999998 Td (concentration \(AUC??:MIC\), rather than peak concentration.) Tj ET
+BT /F1 9 Tf 50 539.3999999999997 Td (Vancomycin has a narrow therapeutic index: sub-therapeutic exposure leads to) Tj ET
+BT /F1 9 Tf 50 526.7999999999997 Td (treatment failure and promotes resistance, while supratherapeutic exposure is) Tj ET
+BT /F1 9 Tf 50 514.1999999999997 Td (associated with nephrotoxicity and ototoxicity. The 2020 ASHP/IDSA/SIDP consensus) Tj ET
+BT /F1 9 Tf 50 501.5999999999997 Td (guidelines therefore recommend AUC-guided monitoring with a target AUC?? of 400-600) Tj ET
+BT /F1 9 Tf 50 488.99999999999966 Td (mg·h/L \(assuming MIC ? 1 mg/L\).) Tj ET
+50 472.39999999999964 m 550 472.39999999999964 l S
+BT /F1 13 Tf 50 459.39999999999964 Td (2. Current Challenges) Tj ET
+BT /F1 8 Tf 60 435.19999999999965 Td (Challenge | Impact) Tj ET
+BT /F1 8 Tf 60 423.99999999999966 Td (Manual calculation using paper or spreadsheets | Error-prone and time-consuming at) Tj ET
+BT /F1 8 Tf 60 412.79999999999967 Td (point of care) Tj ET
+BT /F1 8 Tf 60 401.5999999999997 Td (No mobile tool for bedside TDM | Pharmacists must return to a workstation to perform) Tj ET
+BT /F1 8 Tf 60 390.3999999999997 Td (calculations) Tj ET
+BT /F1 8 Tf 60 379.1999999999997 Td (Population PK used when two levels available | Missed opportunity for) Tj ET
+BT /F1 8 Tf 60 367.9999999999997 Td (patient-specific dose individualisation) Tj ET
+BT /F1 8 Tf 60 356.7999999999997 Td (Dose adjustment is manual and subjective | Inconsistent dosing decisions across clinicians) Tj ET
+BT /F1 8 Tf 60 345.59999999999974 Td (No step-by-step audit trail | Difficult to review or teach the calculation logic) Tj ET
+50 330.39999999999975 m 550 330.39999999999975 l S
+BT /F1 13 Tf 50 317.39999999999975 Td (3. Target Users) Tj ET
+BT /F1 9 Tf 60 293.19999999999976 Td (  * Clinical Pharmacists - primary users performing vancomycin TDM) Tj ET
+BT /F1 9 Tf 60 280.59999999999974 Td (  * Infectious Disease Physicians - reviewing dosing adequacy) Tj ET
+BT /F1 9 Tf 60 267.9999999999997 Td (  * Medical/Pharmacy Students - learning TDM calculations) Tj ET
+50 251.39999999999972 m 550 251.39999999999972 l S
+BT /F1 13 Tf 50 238.39999999999972 Td (4. Functional Requirements Analysis) Tj ET
+BT /F1 11 Tf 50 211.19999999999973 Td (Mandatory Requirements \(all implemented ?\)) Tj ET
+BT /F1 8 Tf 60 190.79999999999973 Td (ID | Requirement | Implementation) Tj ET
+BT /F1 8 Tf 60 179.59999999999974 Td (FR-01 | Collect patient demographics \(weight, height, age, gender, SCr\) |) Tj ET
+BT /F1 8 Tf 60 168.39999999999975 Td (`PatientInputScreen`) Tj ET
+BT /F1 8 Tf 60 157.19999999999976 Td (FR-02 | Calculate Creatinine Clearance using Cockcroft-Gault |) Tj ET
+BT /F1 8 Tf 60 145.99999999999977 Td (`TDMCalculator.calculateCrCl\(\)`) Tj ET
+BT /F1 8 Tf 60 134.79999999999978 Td (FR-03 | Calculate population-based PK parameters \(Ke, Vd, t½, Cl\) | `TDMCalculator`) Tj ET
+BT /F1 8 Tf 60 123.59999999999978 Td (FR-04 | Support Pre-Dose workflow using measured trough | `WorkflowType.PRE`) Tj ET
+BT /F1 8 Tf 60 112.39999999999978 Td (FR-05 | Support Post-Dose workflow using post-infusion level | `WorkflowType.POST`) Tj ET
+BT /F1 8 Tf 60 101.19999999999978 Td (FR-06 | Support Pre+Post workflow with two measured levels | `WorkflowType.PRE_POST`) Tj ET
+BT /F1 8 Tf 60 89.99999999999977 Td (FR-07 | Calculate AUC?? and compare to 400-600 mg·h/L target | `ResultScreen` +) Tj ET
+BT /F1 8 Tf 60 78.79999999999977 Td (`TDMCalculator`) Tj ET
+BT /F1 8 Tf 60 67.59999999999977 Td (FR-08 | Display step-by-step calculation explanation | `ExplanationScreen`) Tj ET
+BT /F1 8 Tf 60 56.399999999999764 Td (FR-09 | Validate all user inputs before calculation | `InputValidator`) Tj ET
+BT /F1 8 Tf 60 45.19999999999976 Td (FR-10 | Allow user to start a new calculation \(reset\) | ViewModel `reset\(\)`) Tj ET
+BT /F1 11 Tf 50 26.99999999999976 Td (Enhancement Requirements \(implemented ?\)) Tj ET
+BT /F1 8 Tf 60 6.59999999999976 Td (ID | Requirement | Implementation) Tj ET
+BT /F1 8 Tf 60 -4.6000000000002395 Td (ER-01 | IBW / ABW dosing weight for obese patients |) Tj ET
+BT /F1 8 Tf 60 -15.800000000000239 Td (`TDMCalculator.calculateDosingWeight\(\)`) Tj ET
+BT /F1 8 Tf 60 -27.000000000000238 Td (ER-02 | User-entered MIC for AUC:MIC calculation | `CalculationInput.mic` field + UI) Tj ET
+BT /F1 8 Tf 60 -38.20000000000024 Td (ER-03 | Two-point Sawchuk-Zaske PK individualisation \(Pre+Post\) |) Tj ET
+BT /F1 8 Tf 60 -49.40000000000023 Td (`TDMCalculator.individualizePrePost\(\)`) Tj ET
+BT /F1 8 Tf 60 -60.600000000000236 Td (ER-04 | Automated dose recommendation to hit AUC target | `ResultScreen`) Tj ET
+BT /F1 8 Tf 60 -71.80000000000024 Td (recommendation card) Tj ET
+BT /F1 8 Tf 60 -83.00000000000024 Td (ER-05 | Inline field-level validation error messages | `PatientInputScreen`,) Tj ET
+BT /F1 8 Tf 60 -94.20000000000024 Td (`CalculationInputScreen`) Tj ET
+50 -109.40000000000025 m 550 -109.40000000000025 l S
+BT /F1 13 Tf 50 -122.40000000000025 Td (5. Non-Functional Requirements) Tj ET
+BT /F1 8 Tf 60 -146.60000000000025 Td (Requirement | How Met) Tj ET
+BT /F1 8 Tf 60 -157.80000000000024 Td (Usability | Material 3 design system, consistent navigation, scrollable forms) Tj ET
+BT /F1 8 Tf 60 -169.00000000000023 Td (Performance | All calculations are synchronous pure functions; sub-millisecond results) Tj ET
+BT /F1 8 Tf 60 -180.20000000000022 Td (Reliability | Input validation prevents invalid calculations from running) Tj ET
+BT /F1 8 Tf 60 -191.4000000000002 Td (Maintainability | MVVM architecture, separation of concerns across packages) Tj ET
+BT /F1 8 Tf 60 -202.6000000000002 Td (Compatibility | Min SDK 26 \(Android 8.0\), targets 98%+ of active Android devices) Tj ET
+BT /F1 8 Tf 60 -213.80000000000018 Td (Accessibility | Sufficient colour contrast per WCAG 2.1; content descriptions on icons) Tj ET
+50 -229.00000000000017 m 550 -229.00000000000017 l S
+BT /F1 13 Tf 50 -242.00000000000017 Td (6. Business Rules) Tj ET
+BT /F1 9 Tf 60 -266.20000000000016 Td (  * AUC?? target range: 400-600 mg·h/L) Tj ET
+BT /F1 9 Tf 60 -278.8000000000002 Td (  * AUC:MIC target: ? 400 \(for susceptible organisms with MIC ? 1 mg/L\)) Tj ET
+BT /F1 9 Tf 60 -291.4000000000002 Td (  * Vancomycin trough target \(legacy reference\): 15-20 mg/L) Tj ET
+BT /F1 9 Tf 60 -304.0000000000002 Td (* CrCl capped at 120 mL/min for Ke estimation \(prevents overestimation in) Tj ET
+BT /F1 9 Tf 60 -316.60000000000025 Td (hyperfiltrators\)) Tj ET
+BT /F1 9 Tf 60 -329.2000000000003 Td (  * IBW calculated using Devine formula; ABW used when TBW > 1.2 × IBW) Tj ET
+BT /F1 9 Tf 60 -341.8000000000003 Td (  * Dosing weight used for both CrCl \(Cockcroft-Gault\) and Vd estimation) Tj ET
+BT /F1 9 Tf 60 -354.4000000000003 Td (* Sawchuk-Zaske requires post-dose level higher than pre-dose level; falls back to) Tj ET
+BT /F1 9 Tf 60 -367.00000000000034 Td (population PK if not met) Tj ET
+BT /F1 9 Tf 60 -379.60000000000036 Td (  * Dose recommendations rounded to nearest 250 mg increment) Tj ET
+50 -396.2000000000004 m 550 -396.2000000000004 l S
+BT /F1 13 Tf 50 -409.2000000000004 Td (7. System Architecture Decision) Tj ET
+BT /F1 9 Tf 50 -433.4000000000004 Td (We chose MVVM with Jetpack Compose because:) Tj ET
+BT /F1 9 Tf 60 -446.0000000000004 Td (* Compose reduces boilerplate compared to XML layouts and makes UI state management) Tj ET
+BT /F1 9 Tf 60 -458.6000000000004 Td (explicit) Tj ET
+BT /F1 9 Tf 60 -471.20000000000044 Td (  * ViewModel cleanly separates calculation logic from the UI lifecycle) Tj ET
+BT /F1 9 Tf 60 -483.80000000000047 Td (  * Navigation Compose provides type-safe, testable route definitions) Tj ET
+BT /F1 9 Tf 60 -496.4000000000005 Td (* The pure-function design of `TDMCalculator` enables straightforward JUnit unit) Tj ET
+BT /F1 9 Tf 60 -509.0000000000005 Td (testing without Android instrumentation) Tj ET
+50 -525.6000000000005 m 550 -525.6000000000005 l S
+BT /F1 13 Tf 50 -538.6000000000005 Td (8. Key Design Decisions) Tj ET
+BT /F1 9 Tf 50 -562.8000000000005 Td (Why separate TDMCalculator from CalculationViewModel?) Tj ET
+BT /F1 9 Tf 50 -575.4000000000005 Td (The calculator contains no Android dependencies, making it fully unit-testable with) Tj ET
+BT /F1 9 Tf 50 -588.0000000000006 Td (plain JUnit. The ViewModel only handles state bridging between the UI and the) Tj ET
+BT /F1 9 Tf 50 -600.6000000000006 Td (calculator.) Tj ET
+BT /F1 9 Tf 50 -617.2000000000006 Td (Why inline validation on both PatientInputScreen and CalculationInputScreen?) Tj ET
+BT /F1 9 Tf 50 -629.8000000000006 Td (Showing errors only on the Review screen \(the original design\) delayed user) Tj ET
+BT /F1 9 Tf 50 -642.4000000000007 Td (feedback. Inline validation provides immediate guidance, reducing input errors before) Tj ET
+BT /F1 9 Tf 50 -655.0000000000007 Td (the review step.) Tj ET
+BT /F1 9 Tf 50 -671.6000000000007 Td (Why IBW/ABW for Vd estimation?) Tj ET
+BT /F1 9 Tf 50 -684.2000000000007 Td (Vancomycin distributes into lean body mass. Using total body weight in obese patients) Tj ET
+BT /F1 9 Tf 50 -696.8000000000008 Td (overestimates Vd and produces inaccurate Ke and AUC values. ABW = IBW + 0.4 × \(TBW ?) Tj ET
+BT /F1 9 Tf 50 -709.4000000000008 Td (IBW\) is the accepted correction factor for vancomycin.) Tj ET
+BT /F1 9 Tf 50 -726.0000000000008 Td (Why a dose recommendation feature?) Tj ET
+BT /F1 9 Tf 50 -738.6000000000008 Td (AUC-guided TDM is only useful if the clinician can act on the result. The) Tj ET
+BT /F1 9 Tf 50 -751.2000000000008 Td (recommendation feature closes this loop by suggesting a dose rounded to a practical) Tj ET
+BT /F1 9 Tf 50 -763.8000000000009 Td (increment, reducing the mental overhead of manual dose adjustment.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000001 00000 n 
+0000000002 00000 n 
+0000000003 00000 n 
+0000000004 00000 n 
+0000000005 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+11359
+%%EOF

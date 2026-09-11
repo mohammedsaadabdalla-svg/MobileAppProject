@@ -1,0 +1,204 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 14486 >>
+stream
+BT /F1 20 Tf 50 700 Td (README) Tj ET
+50 670 m 550 670 l S
+BT /F1 10 Tf 50 645 Td (Converted from Markdown) Tj ET
+
+BT /F1 16 Tf 50 745 Td (? VancoCalc - Vancomycin TDM Assistant) Tj ET
+50 722.6 m 550 722.6 l S
+BT /F1 9 Tf 50 710.6 Td (> A mobile clinical pharmacokinetics calculator for AUC-guided vancomycin therapeutic) Tj ET
+BT /F1 9 Tf 50 698.0 Td (drug monitoring) Tj ET
+BT /F1 9 Tf 50 681.4 Td ([Image: Android]) Tj ET
+BT /F1 9 Tf 50 668.8 Td ([Image: Kotlin]) Tj ET
+BT /F1 9 Tf 50 656.1999999999999 Td ([Image: Jetpack Compose]) Tj ET
+BT /F1 9 Tf 50 643.5999999999999 Td ([Image: Material 3]) Tj ET
+BT /F1 9 Tf 50 630.9999999999999 Td ([Image: License: MIT]) Tj ET
+50 614.3999999999999 m 550 614.3999999999999 l S
+BT /F1 13 Tf 50 601.3999999999999 Td (Course Information) Tj ET
+BT /F1 8 Tf 60 577.1999999999998 Td (Field | Details) Tj ET
+BT /F1 8 Tf 60 565.9999999999998 Td (Course Code | CDE2313) Tj ET
+BT /F1 8 Tf 60 554.7999999999997 Td (Course Title | Mobile Application Development) Tj ET
+BT /F1 8 Tf 60 543.5999999999997 Td (Programme | Bachelor in Data Science) Tj ET
+BT /F1 8 Tf 60 532.3999999999996 Td (Academic Session | 2025/2026) Tj ET
+BT /F1 8 Tf 60 521.1999999999996 Td (Semester | 3) Tj ET
+BT /F1 8 Tf 60 509.9999999999996 Td (Lecturer | Ts Mohd Zulkifli Mohd Zaki) Tj ET
+BT /F1 8 Tf 60 498.7999999999996 Td (Institution | Albukhary International University) Tj ET
+50 483.5999999999996 m 550 483.5999999999996 l S
+BT /F1 13 Tf 50 470.5999999999996 Td (Group Members) Tj ET
+BT /F1 8 Tf 60 446.39999999999964 Td (Student Name | Student ID | GitHub) Tj ET
+BT /F1 8 Tf 60 435.19999999999965 Td (Mohamed Hamdan | AIU24102199 | [@HamdanGitHub]\(https://github.com/HamdanGitHub\)) Tj ET
+BT /F1 8 Tf 60 423.99999999999966 Td (Mohammed Saad | - | -) Tj ET
+50 408.79999999999967 m 550 408.79999999999967 l S
+BT /F1 13 Tf 50 395.79999999999967 Td (Case Study - Problem Overview) Tj ET
+BT /F1 9 Tf 50 371.5999999999997 Td (Vancomycin has a narrow therapeutic index. The 2020 ASHP/IDSA/SIDP consensus) Tj ET
+BT /F1 9 Tf 50 358.99999999999966 Td (guidelines recommend AUC-guided monitoring targeting AUC?? of 400-600 mg·h/L,) Tj ET
+BT /F1 9 Tf 50 346.39999999999964 Td (replacing legacy trough-only monitoring. Clinical pharmacists currently perform these) Tj ET
+BT /F1 9 Tf 50 333.7999999999996 Td (calculations manually using paper or desktop spreadsheets - time-consuming,) Tj ET
+BT /F1 9 Tf 50 321.1999999999996 Td (error-prone, and inaccessible at the point of care.) Tj ET
+BT /F1 11 Tf 50 301.59999999999957 Td (Implemented Solution) Tj ET
+BT /F1 9 Tf 50 281.1999999999996 Td (VancoCalc is a guided multi-step Android calculator supporting three clinical workflows:) Tj ET
+BT /F1 8 Tf 60 264.59999999999957 Td (Workflow | Method | Levels Needed) Tj ET
+BT /F1 8 Tf 60 253.39999999999958 Td (Pre-Dose | Population PK + measured trough | Trough only) Tj ET
+BT /F1 8 Tf 60 242.1999999999996 Td (Post-Dose | Back-calculation from post-infusion level | Post-dose level + sampling time) Tj ET
+BT /F1 8 Tf 60 230.9999999999996 Td (Pre + Post | Two-point Sawchuk-Zaske individualisation | Trough + post-dose +) Tj ET
+BT /F1 8 Tf 60 219.7999999999996 Td (sampling time) Tj ET
+50 204.59999999999962 m 550 204.59999999999962 l S
+BT /F1 13 Tf 50 191.59999999999962 Td (Key Implemented Features) Tj ET
+BT /F1 9 Tf 60 167.39999999999964 Td (  * ? Three TDM workflows - Pre-Dose, Post-Dose, Pre+Post \(Sawchuk-Zaske\)) Tj ET
+BT /F1 9 Tf 60 154.79999999999964 Td (* ?? IBW / ABW dosing weight - adjusted body weight for obese patients \(TBW > 1.2 ×) Tj ET
+BT /F1 9 Tf 60 142.19999999999965 Td (IBW\)) Tj ET
+BT /F1 9 Tf 60 129.59999999999965 Td (  * ? Cockcroft-Gault CrCl with gender correction and obesity adjustment) Tj ET
+BT /F1 9 Tf 60 116.99999999999966 Td (* ? Two-point Sawchuk-Zaske - back-calculates patient-specific Ke and Vd from two) Tj ET
+BT /F1 9 Tf 60 104.39999999999966 Td (measured levels) Tj ET
+BT /F1 9 Tf 60 91.79999999999967 Td (  * ? AUC?? assessment - colour-coded target status card \(400-600 mg·h/L\)) Tj ET
+BT /F1 9 Tf 60 79.19999999999968 Td (  * ? AUC:MIC ratio - user-entered MIC for accurate ratio calculation) Tj ET
+BT /F1 9 Tf 60 66.59999999999968 Td (* ? Dose recommendation engine - suggests rounded dose \(nearest 250 mg\) when AUC??) Tj ET
+BT /F1 9 Tf 60 53.99999999999968 Td (is out of range) Tj ET
+BT /F1 9 Tf 60 41.39999999999968 Td (* ? Step-by-step explanation - every formula, input value, and intermediate result) Tj ET
+BT /F1 9 Tf 60 28.799999999999677 Td (displayed) Tj ET
+BT /F1 9 Tf 60 16.199999999999676 Td (  * ? Inline field-level validation - real-time error feedback on every input screen) Tj ET
+BT /F1 9 Tf 60 3.5999999999996763 Td (  * ? Dark / light theme with Material 3 dynamic colour on Android 12+) Tj ET
+50 -13.000000000000323 m 550 -13.000000000000323 l S
+BT /F1 13 Tf 50 -26.000000000000323 Td (Technology Stack and Application Architecture) Tj ET
+BT /F1 11 Tf 50 -53.20000000000032 Td (Stack) Tj ET
+BT /F1 8 Tf 60 -73.60000000000032 Td (Layer | Technology) Tj ET
+BT /F1 8 Tf 60 -84.80000000000032 Td (Language | Kotlin) Tj ET
+BT /F1 8 Tf 60 -96.00000000000033 Td (UI | Jetpack Compose + Material 3) Tj ET
+BT /F1 8 Tf 60 -107.20000000000033 Td (Navigation | Navigation Compose) Tj ET
+BT /F1 8 Tf 60 -118.40000000000033 Td (State | ViewModel + `mutableStateOf`) Tj ET
+BT /F1 8 Tf 60 -129.60000000000034 Td (Testing | JUnit 4) Tj ET
+BT /F1 8 Tf 60 -140.80000000000032 Td (Build | Gradle with Kotlin DSL) Tj ET
+BT /F1 8 Tf 60 -152.0000000000003 Td (Min SDK | 26 \(Android 8.0\)) Tj ET
+BT /F1 8 Tf 60 -163.2000000000003 Td (Target SDK | 35) Tj ET
+BT /F1 11 Tf 50 -181.4000000000003 Td (Architecture - MVVM) Tj ET
+BT /F1 9 Tf 50 -201.8000000000003 Td (UI Screens \(Compose\)) Tj ET
+BT /F1 9 Tf 50 -214.4000000000003 Td (?  user events) Tj ET
+BT /F1 9 Tf 50 -227.00000000000028 Td (?) Tj ET
+BT /F1 9 Tf 50 -239.60000000000028 Td (CalculationViewModel          ? holds all session state) Tj ET
+BT /F1 9 Tf 50 -252.20000000000027 Td (?) Tj ET
+BT /F1 9 Tf 50 -264.8000000000003 Td (???? InputValidator     ? validates input, returns errors) Tj ET
+BT /F1 9 Tf 50 -277.4000000000003 Td (?) Tj ET
+BT /F1 9 Tf 50 -290.00000000000034 Td (???? TDMCalculator      ? pure PK math, no Android deps) Tj ET
+BT /F1 9 Tf 50 -302.60000000000036 Td (?) Tj ET
+BT /F1 9 Tf 50 -315.2000000000004 Td (?) Tj ET
+BT /F1 9 Tf 50 -327.8000000000004 Td (CalculationResult    ? displayed in ResultScreen / ExplanationScreen) Tj ET
+BT /F1 9 Tf 50 -344.40000000000043 Td (Package layout:) Tj ET
+BT /F1 9 Tf 50 -357.00000000000045 Td (com.example.tdminsight) Tj ET
+BT /F1 9 Tf 50 -369.6000000000005 Td (??? data/model/      PatientData, CalculationInput, CalculationResult, WorkflowType) Tj ET
+BT /F1 9 Tf 50 -382.2000000000005 Td (??? engine/          TDMCalculator \(all PK equations\)) Tj ET
+BT /F1 9 Tf 50 -394.8000000000005 Td (??? validation/      InputValidator \(ERROR + WARNING severity\)) Tj ET
+BT /F1 9 Tf 50 -407.40000000000055 Td (??? viewmodel/       CalculationViewModel) Tj ET
+BT /F1 9 Tf 50 -420.00000000000057 Td (??? ui/) Tj ET
+BT /F1 9 Tf 50 -432.6000000000006 Td (??? navigation/  Screen routes + NavGraph) Tj ET
+BT /F1 9 Tf 50 -445.2000000000006 Td (??? screens/     6 Composable screens) Tj ET
+BT /F1 9 Tf 50 -457.80000000000064 Td (??? theme/       Colours, Material 3 theme) Tj ET
+50 -474.40000000000066 m 550 -474.40000000000066 l S
+BT /F1 13 Tf 50 -487.40000000000066 Td (Installation Guide) Tj ET
+BT /F1 9 Tf 50 -511.60000000000065 Td (Requirements: Android Studio Hedgehog \(2023.1.1\)+, JDK 17, Android SDK 35,) Tj ET
+BT /F1 9 Tf 50 -524.2000000000006 Td (device/emulator API 26+) Tj ET
+BT /F1 9 Tf 50 -540.8000000000006 Td (git clone https://github.com/HamdanGitHub/MobileAppProject.git) Tj ET
+BT /F1 9 Tf 60 -557.4000000000007 Td (  1. Open Android Studio ? Open ? select the project folder) Tj ET
+BT /F1 9 Tf 60 -570.0000000000007 Td (  2. Wait for Gradle sync) Tj ET
+BT /F1 9 Tf 60 -582.6000000000007 Td (  3. Connect a device or start an AVD) Tj ET
+BT /F1 9 Tf 60 -595.2000000000007 Td (  4. Press Run ? \(`Shift+F10`\)) Tj ET
+50 -611.8000000000008 m 550 -611.8000000000008 l S
+BT /F1 13 Tf 50 -624.8000000000008 Td (How to Build the Project) Tj ET
+BT /F1 16 Tf 50 -654.0000000000008 Td (Debug APK) Tj ET
+50 -676.4000000000008 m 550 -676.4000000000008 l S
+BT /F1 9 Tf 50 -684.4000000000008 Td (./gradlew assembleDebug) Tj ET
+BT /F1 16 Tf 50 -706.0000000000008 Td (Release APK \(requires signing config\)) Tj ET
+50 -728.4000000000008 m 550 -728.4000000000008 l S
+BT /F1 9 Tf 50 -736.4000000000008 Td (./gradlew assembleRelease) Tj ET
+BT /F1 16 Tf 50 -758.0000000000008 Td (Run all unit tests) Tj ET
+50 -780.4000000000008 m 550 -780.4000000000008 l S
+BT /F1 9 Tf 50 -788.4000000000008 Td (./gradlew test) Tj ET
+50 -805.0000000000008 m 550 -805.0000000000008 l S
+BT /F1 13 Tf 50 -818.0000000000008 Td (APK Download) Tj ET
+BT /F1 9 Tf 50 -842.2000000000008 Td (Latest release APK: apk/app-release.apk) Tj ET
+BT /F1 9 Tf 50 -858.8000000000009 Td (To install: enable Install from unknown sources on your device, then open the APK file.) Tj ET
+50 -875.4000000000009 m 550 -875.4000000000009 l S
+BT /F1 13 Tf 50 -888.4000000000009 Td (Screenshots) Tj ET
+BT /F1 8 Tf 60 -912.6000000000009 Td (Home | Patient Input | Calculation Input) Tj ET
+BT /F1 8 Tf 60 -923.800000000001 Td (![Home]\(screenshots/home.png\) | ![Patient]\(screenshots/patient_input.png\) |) Tj ET
+BT /F1 8 Tf 60 -935.000000000001 Td (![Calc]\(screenshots/calc_input.png\)) Tj ET
+BT /F1 8 Tf 60 -950.2000000000011 Td (Review | Results | Step-by-Step) Tj ET
+BT /F1 8 Tf 60 -961.4000000000011 Td (![Review]\(screenshots/review.png\) | ![Results]\(screenshots/results.png\) |) Tj ET
+BT /F1 8 Tf 60 -972.6000000000012 Td (![Steps]\(screenshots/explanation.png\)) Tj ET
+BT /F1 9 Tf 50 -987.8000000000012 Td (> Screenshots to be added after final build.) Tj ET
+50 -1004.4000000000012 m 550 -1004.4000000000012 l S
+BT /F1 13 Tf 50 -1017.4000000000012 Td (GitHub Repository Structure) Tj ET
+BT /F1 9 Tf 50 -1041.6000000000013 Td (MobileAppProject/) Tj ET
+BT /F1 9 Tf 50 -1054.2000000000012 Td (??? README.md                          # This file) Tj ET
+BT /F1 9 Tf 50 -1066.800000000001 Td (??? LICENCE                            # MIT Licence) Tj ET
+BT /F1 9 Tf 50 -1079.400000000001 Td (??? .gitignore) Tj ET
+BT /F1 9 Tf 50 -1092.000000000001 Td (??? app/                               # Android Studio project source) Tj ET
+BT /F1 9 Tf 50 -1104.6000000000008 Td (??? gradle/                            # Gradle wrapper) Tj ET
+BT /F1 9 Tf 50 -1117.2000000000007 Td (??? screenshots/                       # App screenshots) Tj ET
+BT /F1 9 Tf 50 -1129.8000000000006 Td (??? docs/) Tj ET
+BT /F1 9 Tf 50 -1142.4000000000005 Td (?   ??? Case_Study_Analysis.md         # Full case study breakdown) Tj ET
+BT /F1 9 Tf 50 -1155.0000000000005 Td (?   ??? wireframe/wireframes.md        # ASCII wireframes for all 6 screens) Tj ET
+BT /F1 9 Tf 50 -1167.6000000000004 Td (?   ??? diagrams/architecture.md      # MVVM, navigation & data flow diagrams) Tj ET
+BT /F1 9 Tf 50 -1180.2000000000003 Td (??? apk/) Tj ET
+BT /F1 9 Tf 50 -1192.8000000000002 Td (?   ??? app-release.apk                # Release APK) Tj ET
+BT /F1 9 Tf 50 -1205.4 Td (??? presentation/) Tj ET
+BT /F1 9 Tf 50 -1218.0 Td (?   ??? Presentation.pptx) Tj ET
+BT /F1 9 Tf 50 -1230.6 Td (?   ??? Presentation.pdf) Tj ET
+BT /F1 9 Tf 50 -1243.1999999999998 Td (??? ai/) Tj ET
+BT /F1 9 Tf 50 -1255.7999999999997 Td (?   ??? AI_Usage_Log.md                # AI usage declaration \(7 entries\)) Tj ET
+BT /F1 9 Tf 50 -1268.3999999999996 Td (??? assets/                            # Supporting resources) Tj ET
+50 -1284.9999999999995 m 550 -1284.9999999999995 l S
+BT /F1 13 Tf 50 -1297.9999999999995 Td (Acknowledgements) Tj ET
+BT /F1 9 Tf 60 -1322.1999999999996 Td (  * PK equations: Matzke GR et al. \(1984\); Sawchuk & Zaske \(1976\)) Tj ET
+BT /F1 9 Tf 60 -1334.7999999999995 Td (  * CrCl: Cockcroft DW & Gault MH \(1976\)) Tj ET
+BT /F1 9 Tf 60 -1347.3999999999994 Td (  * Dosing targets: ASHP/IDSA/SIDP 2020 Vancomycin Monitoring Consensus Guidelines) Tj ET
+BT /F1 9 Tf 60 -1359.9999999999993 Td (* Built with [Jetpack Compose]\(https://developer.android.com/jetpack/compose\) and) Tj ET
+BT /F1 9 Tf 60 -1372.5999999999992 Td ([Material 3]\(https://m3.material.io\)) Tj ET
+50 -1389.1999999999991 m 550 -1389.1999999999991 l S
+BT /F1 13 Tf 50 -1402.1999999999991 Td (References) Tj ET
+BT /F1 9 Tf 50 -1426.3999999999992 Td (Cockcroft, D. W., & Gault, M. H. \(1976\). Prediction of creatinine clearance from) Tj ET
+BT /F1 9 Tf 50 -1438.999999999999 Td (serum creatinine. Nephron, 16\(1\), 31-41. https://doi.org/10.1159/000180580) Tj ET
+BT /F1 9 Tf 50 -1455.599999999999 Td (Matzke, G. R., McGory, R. W., Halstenson, C. E., & Keane, W. F. \(1984\).) Tj ET
+BT /F1 9 Tf 50 -1468.199999999999 Td (Pharmacokinetics of vancomycin in patients with various degrees of renal function.) Tj ET
+BT /F1 9 Tf 50 -1480.7999999999988 Td (Antimicrobial Agents and Chemotherapy, 25\(4\), 433-437.) Tj ET
+BT /F1 9 Tf 50 -1497.3999999999987 Td (Rybak, M. J., Le, J., Lodise, T. P., Levine, D. P., Bradley, J. S., Liu, C., Mueller,) Tj ET
+BT /F1 9 Tf 50 -1509.9999999999986 Td (B. A., Pai, M. P., Wong-Beringer, A., Rotschafer, J. C., Rodvold, K. A., Maples, H.) Tj ET
+BT /F1 9 Tf 50 -1522.5999999999985 Td (D., & Lomaestro, B. M. \(2020\). Therapeutic monitoring of vancomycin for serious) Tj ET
+BT /F1 9 Tf 50 -1535.1999999999985 Td (methicillin-resistant Staphylococcus aureus infections: A revised consensus guideline) Tj ET
+BT /F1 9 Tf 50 -1547.7999999999984 Td (and review. American Journal of Health-System Pharmacy, 77\(11\), 835-864.) Tj ET
+BT /F1 9 Tf 50 -1560.3999999999983 Td (https://doi.org/10.1093/ajhp/zxaa036) Tj ET
+BT /F1 9 Tf 50 -1576.9999999999982 Td (Sawchuk, R. J., & Zaske, D. E. \(1976\). Pharmacokinetics of dosing regimens which) Tj ET
+BT /F1 9 Tf 50 -1589.599999999998 Td (utilize multiple intravenous infusions: Gentamicin in burn patients. Journal of) Tj ET
+BT /F1 9 Tf 50 -1602.199999999998 Td (Pharmacokinetics and Biopharmaceutics, 4\(2\), 183-195.) Tj ET
+50 -1618.799999999998 m 550 -1618.799999999998 l S
+BT /F1 9 Tf 50 -1627.799999999998 Td (> ?? Disclaimer: VancoCalc is an academic prototype developed for CDE2313. It must) Tj ET
+BT /F1 9 Tf 50 -1640.3999999999978 Td (not be used for clinical decision-making without review by a qualified healthcare) Tj ET
+BT /F1 9 Tf 50 -1652.9999999999977 Td (professional.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000001 00000 n 
+0000000002 00000 n 
+0000000003 00000 n 
+0000000004 00000 n 
+0000000005 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+14850
+%%EOF
