@@ -41,3 +41,26 @@ gradle-app.setting
 
 # Android Studio
 *.orig
+
+# ---- Added (tidy): common Android/Gradle/IDE/OS ignores (additive) ----
+# OS
+Thumbs.db
+Desktop.ini
+
+# IDE / Android Studio
+.idea/
+*.iws
+*.ipr
+
+# Gradle / build outputs
+**/build/
+/out/
+
+# Android / Kotlin
+*.apk
+*.aab
+*.hprof
+.kotlin/
+
+# Local environment
+local.properties
