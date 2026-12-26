@@ -21,6 +21,15 @@ This repository is a **student course project** (academic prototype) for CDE2313
 
 The repository includes the Android app source (`app/`), project documentation (`docs/`), AI usage log (`ai/`), supporting assets (`assets/`), and project screenshots (`screenshots/`). No release APK or presentation slide deck is committed in this repository snapshot.
 
+## Related repository
+
+This repository and [mohammedsaadabdalla-svg/TDM-Insight](https://github.com/mohammedsaadabdalla-svg/TDM-Insight) are related **vancomycin/TDM CDE2313 student-app** repositories, but they are **separate snapshots/codebases** (not a merged history).
+
+- **MobileAppProject** (this repository, default branch `master`) is the more complete app snapshot: it includes the Android app plus `docs/` materials, a `screenshots/` folder, and an `ai/` module/log.
+- **TDM-Insight** is another snapshot of the same project line and currently tracks some local/build/IDE files as-is (for example `.gradle/`, `build/`, and `local.properties`).
+
+*Documentation recommendation (non-destructive):* keep both repositories, but treat **MobileAppProject** as the fuller submission snapshot unless you decide otherwise. This README does not merge, delete, or replace either codebase.
+
 ---
 
 ## Course Information
@@ -140,7 +149,7 @@ The main folders/files in this repository are:
 - `app/` — Android application module (source, resources, manifest, Gradle config)
 - `ai/` — AI usage declaration/log (`AI_Usage_Log.md`)
 - `assets/` — supporting resources/notes (see `assets/README.md`)
-- `docs/` — case study, wireframes, architecture diagrams, and project structure doc
+- `docs/` — case study, wireframes, architecture diagrams, and project structure doc (see [`docs/README.md`](docs/README.md) for an index)
 - `screenshots/` — project screenshots (PNG files)
 - `gradle/` — Gradle wrapper files
 - `build.gradle.kts`, `settings.gradle.kts`, `gradle.properties`, `gradlew.bat` — Gradle project configuration
